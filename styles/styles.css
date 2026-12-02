@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #12151e;
+    color: #e2e8f0;
+
+    span {
+        color: #38bdf8;
+    }
+}
+
+.container {
+    background-color: #1e293b;
+    border: #334155;
+}
+
+h2 {
+    background-color: #1e293b;
+    border: #334155;
+    text-align: center;
+    padding: 10px;
+}
+
+.formulario {
+    text-align: center;
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+}
+
+main {
+    height: 700px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.explicar {
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 2px;
+    color: #fff;
+}
